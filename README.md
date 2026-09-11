@@ -43,6 +43,16 @@ This dataset contains nearly one month of performance monitoring data collected 
 
 📅 Time range: 26/12/2023 → 26/01/2024
 
+### Christmas 2025 follow-up Voyager campaign
+
+A separate, later Voyager campaign was collected on the same 339-km NDFF
+loop. The raw file retains the real acquisition timestamps from
+22/12/2025 16:38:43 to 24/01/2026 16:10:55 and contains 20,960 valid
+eight-channel BER records. It has not been resampled to 15-minute intervals.
+The unchanged raw CSV, checksum, schema, and repeated-header handling note are
+available in
+[NDFF_Voyager_Christmas_2025](OTN%20Monitoring%20Data_one_month/NDFF_Voyager_Christmas_2025/).
+
 ### OFC2023 Data ([986 km Field Trial of Cascaded ANN-based Link-Penalty Models for QoT Prediction](https://ieeexplore.ieee.org/document/10116127))
 
 The experimental details are documented in [our published paper](https://ieeexplore.ieee.org/document/10116127) in OFC 2023. This dataset supports research in end-to-end QoT prediction and multi-vendor equipment performance comparison, among other applications.
